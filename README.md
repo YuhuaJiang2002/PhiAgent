@@ -1,5 +1,14 @@
 # PhiAgent-0
 
+> [!TIP]
+> **Recommended reading: [HarnessMM](https://github.com/YuhuaJiang2002/HarnessMM)**
+>
+> For agent harness optimization and token efficiency, we recommend reading HarnessMM.
+> It uses recursive self-improvement to reduce token use while preserving task performance.
+> Start with the [project overview](https://github.com/YuhuaJiang2002/HarnessMM),
+> [integration guide](https://github.com/YuhuaJiang2002/HarnessMM/blob/main/docs/INTEGRATION.md),
+> and [reproduction instructions](https://github.com/YuhuaJiang2002/HarnessMM/blob/main/REPRODUCE.md).
+
 > **Play every video directly on the
 > [web demo](https://yuhuajiang2002.github.io/PhiAgent/).**
 
